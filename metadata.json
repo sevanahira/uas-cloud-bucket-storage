@@ -1,0 +1,6 @@
+{
+  "name": "EduBucket — Penyimpanan Dokumen Institusi Pendidikan",
+  "description": "Aplikasi web simulasi Bucket Storage berbasis akses publik untuk pengelolaan dokumen akademik dan administrasi institusi pendidikan menggunakan Supabase Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
